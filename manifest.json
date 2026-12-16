@@ -1,0 +1,11 @@
+{
+ "version": "0.4.0",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.0.zip",
+ "sha256": "710fa8dced5258a89a3a44a10c2a91f4f3c1224082fd32b6d4818ade592715f1",
+ "size": 1178177,
+ "runtime": {
+  "python": "3.13",
+  "qt": "6.12.1"
+ },
+ "notes": "첫 배포: 자동 업데이트 포함"
+}
