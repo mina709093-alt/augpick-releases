@@ -1,11 +1,11 @@
 {
- "version": "0.4.6",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.6.zip",
- "sha256": "bb4bcf3eefef95057445a5e49c4ffe96bf8f6a2ab346ab56d2636825976a9e0e",
- "size": 1536533,
+ "version": "0.4.7",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.7.zip",
+ "sha256": "3c47375ef59b091ce7f82cff5c05516ae1f54b389194a036ce736bebd62bc9f9",
+ "size": 1537615,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "카드·창에 순위 대신 역할(AP/AD 딜러, 탱커, 서폿, 공용) 표시, 대마법사 고르면 트린다미어 E·레나타 W는 1레벨만"
+ "notes": "탱커↔딜러로 바꿔 가면 다음 증강도 그 방향, 대마법사 멜 W 1레벨 유지, 추천 목록 정렬 수정"
 }
