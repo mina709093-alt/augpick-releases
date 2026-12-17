@@ -1,11 +1,11 @@
 {
- "version": "0.4.4",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.4.zip",
- "sha256": "8f7434cb0406e9409a4165352740fd0d6d630b3a162a3e2013828186617a2da0",
- "size": 1534297,
+ "version": "0.4.5",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.5.zip",
+ "sha256": "a1c89683db0b4263307669e85cb9e1637554889cf54ba95b850fe2790d11423e",
+ "size": 1535393,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "고른 증강 기준으로 아이템·다음 증강이 따라감(AP/AD, 서폿/딜러/탱커), 카드에 역할 표시, 카이사 등 빌드 갈래 분류 수정, '이전 게임' 문구"
+ "notes": "아이템을 산 뒤에도 고른 방향 유지(딜 소나·잔나, 온힛 카이사), 소라카·세나 서폿/딜 전환, 카드 줄 잘림 수정"
 }
