@@ -1,11 +1,11 @@
 {
- "version": "0.4.3",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.3.zip",
- "sha256": "f46e5b3b15e95a5cae09cf8eda5bb47a39ea07d008310d617214acc2888d59e0",
- "size": 1530893,
+ "version": "0.4.4",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.4.zip",
+ "sha256": "8f7434cb0406e9409a4165352740fd0d6d630b3a162a3e2013828186617a2da0",
+ "size": 1534297,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "Preview 사자성어/롤문철 말투, 반복 킬러 대응 아이템, 풀템 교체 추천, 하이브리드(AP/AD) 챔피언 개선, 궁 봉인 증강 대응, 게임 종료 시 메인 창, 복사 기능 제거, 안정성 개선"
+ "notes": "고른 증강 기준으로 아이템·다음 증강이 따라감(AP/AD, 서폿/딜러/탱커), 카드에 역할 표시, 카이사 등 빌드 갈래 분류 수정, '이전 게임' 문구"
 }
