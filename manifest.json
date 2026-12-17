@@ -1,11 +1,11 @@
 {
- "version": "0.4.8",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.8.zip",
- "sha256": "f9487aff877c3832c68a5642035f705f300c79f9bcd5505e1c25178952e2eb62",
- "size": 1538045,
+ "version": "0.4.9",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.9.zip",
+ "sha256": "adc0abe9e84dbd17f7beba1bbe1ffb17d1c29b28fb8bcf951cfcfa4f258a69e8",
+ "size": 1538387,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "스킬 추천이 판마다 첫 레벨업부터 바로 뜨도록 개선, 대마법사 스킬 유지 챔피언 추가(마오카이·에코·요릭·카타리나·모데카이저)"
+ "notes": "스킬 추천: HUD 크기가 기본과 다를 때 화살표를 놓치던 문제, 게임 응답이 늦을 때 표시가 꺼지던 문제 해결"
 }
