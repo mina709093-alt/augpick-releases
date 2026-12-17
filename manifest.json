@@ -1,11 +1,11 @@
 {
- "version": "0.4.1",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.1.zip",
- "sha256": "ce41cce5de2bc689719ea794ede27d13fafdc18ec30da6e1687d719f0886d939",
- "size": 1265745,
+ "version": "0.4.2",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.2.zip",
+ "sha256": "5c005c872796e2263bdb5819c72d6ea2695cd3005bfa162d26174a71b43ac30c",
+ "size": 1500636,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "가상 전투 시뮬레이션 결과를 증강 추천에 보조 점수로 반영"
+ "notes": "메인 화면, 지난 판 보기(아쉬운 점), 쭈 아이콘"
 }
