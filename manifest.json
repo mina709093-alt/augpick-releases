@@ -1,11 +1,11 @@
 {
- "version": "0.4.7",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.7.zip",
- "sha256": "3c47375ef59b091ce7f82cff5c05516ae1f54b389194a036ce736bebd62bc9f9",
- "size": 1537615,
+ "version": "0.4.8",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.8.zip",
+ "sha256": "f9487aff877c3832c68a5642035f705f300c79f9bcd5505e1c25178952e2eb62",
+ "size": 1538045,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "탱커↔딜러로 바꿔 가면 다음 증강도 그 방향, 대마법사 멜 W 1레벨 유지, 추천 목록 정렬 수정"
+ "notes": "스킬 추천이 판마다 첫 레벨업부터 바로 뜨도록 개선, 대마법사 스킬 유지 챔피언 추가(마오카이·에코·요릭·카타리나·모데카이저)"
 }
