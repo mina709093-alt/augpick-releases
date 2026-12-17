@@ -1,11 +1,11 @@
 {
- "version": "0.4.5",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.5.zip",
- "sha256": "a1c89683db0b4263307669e85cb9e1637554889cf54ba95b850fe2790d11423e",
- "size": 1535393,
+ "version": "0.4.6",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.6.zip",
+ "sha256": "bb4bcf3eefef95057445a5e49c4ffe96bf8f6a2ab346ab56d2636825976a9e0e",
+ "size": 1536533,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "아이템을 산 뒤에도 고른 방향 유지(딜 소나·잔나, 온힛 카이사), 소라카·세나 서폿/딜 전환, 카드 줄 잘림 수정"
+ "notes": "카드·창에 순위 대신 역할(AP/AD 딜러, 탱커, 서폿, 공용) 표시, 대마법사 고르면 트린다미어 E·레나타 W는 1레벨만"
 }
