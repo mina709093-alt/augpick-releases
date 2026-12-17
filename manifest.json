@@ -1,11 +1,11 @@
 {
- "version": "0.4.9",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.9.zip",
- "sha256": "adc0abe9e84dbd17f7beba1bbe1ffb17d1c29b28fb8bcf951cfcfa4f258a69e8",
- "size": 1538387,
+ "version": "0.4.10",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.10.zip",
+ "sha256": "d284ba62cf7e40d6ecec2e47fb722f3dc968bd91ba55bcc1b1fcb7397baf86db",
+ "size": 1540043,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "스킬 추천: HUD 크기가 기본과 다를 때 화살표를 놓치던 문제, 게임 응답이 늦을 때 표시가 꺼지던 문제 해결"
+ "notes": "HUD 크기를 PC마다 한 번만 찾아 고정(롤 설정이 바뀔 때만 다시), 업데이트 확인이 배포 직후에도 바로 새 버전을 찾음"
 }
