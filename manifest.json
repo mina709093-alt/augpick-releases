@@ -1,11 +1,11 @@
 {
- "version": "0.4.10",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.10.zip",
- "sha256": "d284ba62cf7e40d6ecec2e47fb722f3dc968bd91ba55bcc1b1fcb7397baf86db",
- "size": 1540043,
+ "version": "0.4.11",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.11.zip",
+ "sha256": "121455e7f32ad2d178e059780c8d5f169eb37749bed4e70456ccf3e33b701330",
+ "size": 1541320,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "HUD 크기를 PC마다 한 번만 찾아 고정(롤 설정이 바뀔 때만 다시), 업데이트 확인이 배포 직후에도 바로 새 버전을 찾음"
+ "notes": "카드에 '재미 조합' 표시(영상에서 크게 터진 조합), 대마법사 1레벨 유지에 애니비아 Q·릴리아 W 추가, 업데이트 확인 30분마다"
 }
