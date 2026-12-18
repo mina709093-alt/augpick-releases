@@ -1,11 +1,11 @@
 {
- "version": "0.4.31",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.31.zip",
- "sha256": "a028a22155bb09c12d532127ee3fb2c29835fb51fadad396a4641f4a3d577048",
- "size": 1599331,
+ "version": "0.4.32",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.32.zip",
+ "sha256": "7ad53b33f6bf14a2a059037a10c645b3caf62538267d1f4b2ccf69fd274e214c",
+ "size": 1599423,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "프리즘 모루 실제 문구로 맞춤(이동 속도·모든 피해 흡혈 파편 읽기)"
+ "notes": "딜러 챔피언에게 붐 앤 베이스와 함께 장갑 충격 추천하지 않음"
 }
