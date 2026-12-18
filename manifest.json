@@ -1,11 +1,11 @@
 {
- "version": "0.4.24",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.24.zip",
- "sha256": "b25c42454513bb4917663d340828d4dfff9eea7b8ec939bff8a9a49424ce71cd",
- "size": 1595859,
+ "version": "0.4.25",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.25.zip",
+ "sha256": "2d4b3e273cd692d8505bfb842c9be533267c4c90c1c8cfcd696496a2c23a0923",
+ "size": 1596209,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "증강 카드에 마우스를 올린 뒤 누른 선택도 바로 인식(강조 잔상·선택 기록 누락 수정)"
+ "notes": "판 시작 직후 정보가 비어도 판 기록, 밀린 기록 업로드, 체력 재생 아이템도 상대 회복으로"
 }
