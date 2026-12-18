@@ -1,11 +1,11 @@
 {
- "version": "0.4.14",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.14.zip",
- "sha256": "de07a8bc1a3e5f7af7e356f18114f3f798219b37fa7e030ba11eec12567a783a",
- "size": 1557819,
+ "version": "0.4.15",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.15.zip",
+ "sha256": "7d6ca21439098df208c7bce490fe3738e0f3ce1ad94d39ab338f93efa996d35e",
+ "size": 1579178,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "Preview 문구 다양화: 문구 대폭 추가, 최근 12판에 나온 문장 피하기, 마무리 한마디, 조사 자연스럽게"
+ "notes": "증강 237개 효과 전수 점검(역할 78개 수정), 아이템 능력치 17개 수정, 강화 증강 아이템을 두 번째 안으로, 이케시아의 몰락 아이템 둘 다, 반복 킬러 방어템 우선, 상대 피해 유형에 킬 많은 상대 더 반영"
 }
