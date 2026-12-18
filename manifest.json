@@ -1,11 +1,11 @@
 {
- "version": "0.4.23",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.23.zip",
- "sha256": "0cc78c83a503993b6289e0d9ed3ae2da86c707fdb01fa4d66d006b8e353902d7",
- "size": 1595722,
+ "version": "0.4.24",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.24.zip",
+ "sha256": "b25c42454513bb4917663d340828d4dfff9eea7b8ec939bff8a9a49424ce71cd",
+ "size": 1595859,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "증강 241개 더블체크: 쿨감·방향 분류 보정(신비한 주먹 등)"
+ "notes": "증강 카드에 마우스를 올린 뒤 누른 선택도 바로 인식(강조 잔상·선택 기록 누락 수정)"
 }
