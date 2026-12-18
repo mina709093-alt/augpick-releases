@@ -1,11 +1,11 @@
 {
- "version": "0.4.17",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.17.zip",
- "sha256": "77234bfb44e0ba4678499a472d79f71415c86bb1bfe661cf909dadaaf776b222",
- "size": 1582823,
+ "version": "0.4.18",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.18.zip",
+ "sha256": "6412e7f1784a9c844b7bd46353dd5b48674582dd4cbfa8c7eae2935e09a4ae71",
+ "size": 1584058,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "서폿은 대응 아이템도 서폿용(기사의 맹세·솔라리), 상대 피해 유형 추정 정확도 개선(스킬 피해 유형·챔피언 딜 비중 반영), Preview: 서폿 딜 비중 지적·재료 아이템 방어 오판 수정, 조기 종료 판 승패 기록 보완"
+ "notes": "탱커 챔피언에게 딜러용 증강 추천 줄임, 빌드와 안 맞는 퀘스트 아이템은 빌드에서 빼고 안내, 치유 감소 판단 개선, 통계 탭 역할 그래프 클릭 시 역할별 전적, Preview 문구 수정"
 }
