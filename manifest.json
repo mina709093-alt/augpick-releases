@@ -1,11 +1,11 @@
 {
- "version": "0.4.22",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.22.zip",
- "sha256": "7db65ec2c831a7eda9f90035340824116b8aa8d9f9f54777925d3ac7e1c824b9",
- "size": 1595581,
+ "version": "0.4.23",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.23.zip",
+ "sha256": "0cc78c83a503993b6289e0d9ed3ae2da86c707fdb01fa4d66d006b8e353902d7",
+ "size": 1595722,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "증강 추천 판단 전수 점검: 효과 기준 AP/AD 방향, AP 전용 챔피언에 AD 증강 감점(반대도), 보석 건틀릿·취약·죽음의 순환 분류 수정"
+ "notes": "증강 241개 더블체크: 쿨감·방향 분류 보정(신비한 주먹 등)"
 }
