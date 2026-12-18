@@ -1,11 +1,11 @@
 {
- "version": "0.4.33",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.33.zip",
- "sha256": "895668d923411ad2b6b34942187cafad4b0471db22c57027e31b109638d0009e",
- "size": 1599745,
+ "version": "0.4.34",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.34.zip",
+ "sha256": "12bbd85a425531e15a6fa6a81feb8b7d82007a32f7a6226ed82f4391a5c6139c",
+ "size": 1599881,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "프리즘 모루: 이동 속도·체력 회복 및 보호막 파편도 비교"
+ "notes": "탱커로 갈 수 있는 챔피언은 첫 방어 증강부터 탱커 아이템 추천"
 }
