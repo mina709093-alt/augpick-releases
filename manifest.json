@@ -1,11 +1,11 @@
 {
- "version": "0.4.26",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.26.zip",
- "sha256": "0af06988926b64629f96eea66b4ec5ee5733ee52acf659bf24387bad971949c6",
- "size": 1597462,
+ "version": "0.4.27",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.27.zip",
+ "sha256": "317263e876da15125439cd33ff509995ae998960614a21fdbc99474e61fc89da",
+ "size": 1597865,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "프리즘 모루(모든 피해 흡혈·체력 및 크기) 비교, 한 장 못 읽어도 나머지로 추천"
+ "notes": "롤이 전체 화면이면 '테두리 없음'으로 바꾸라는 알림 (전체 화면에서는 증강 강조가 안 보임)"
 }
