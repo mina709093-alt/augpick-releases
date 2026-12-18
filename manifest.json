@@ -1,11 +1,11 @@
 {
- "version": "0.4.12",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.12.zip",
- "sha256": "fe5b1d8afb636627ff0b7b6cfd051c1363daa3c6f79ffece876cddffe2e47178",
- "size": 1548802,
+ "version": "0.4.13",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.13.zip",
+ "sha256": "0cb6e779a224f00e19ac54b32770a799e05384f3959a9f64a2e8048e5e9197e3",
+ "size": 1550493,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "통계 탭 추가: 게임 모드별 챔피언/역할 원형 그래프, 챔피언 클릭 시 전적, 기간 필터, 추천대로 vs 다르게 고른 판 비교, 나를 많이 잡은 챔피언, 평균 대비 딜 비중, 많이 고른 증강"
+ "notes": "통계 탭 추가: 최근 흐름, 역할별 성적, 같이 고른 증강 조합, 역할별 자주 산 아이템, 챔피언별 많이 고른 증강/가장 잘 풀린 판"
 }
