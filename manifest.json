@@ -1,11 +1,11 @@
 {
- "version": "0.4.27",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.27.zip",
- "sha256": "317263e876da15125439cd33ff509995ae998960614a21fdbc99474e61fc89da",
- "size": 1597865,
+ "version": "0.4.28",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.28.zip",
+ "sha256": "3a248d201b8920cc1d4ea1365495727b093d1a0a2a775286a737e63ce5843036",
+ "size": 1598045,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "롤이 전체 화면이면 '테두리 없음'으로 바꾸라는 알림 (전체 화면에서는 증강 강조가 안 보임)"
+ "notes": "'아이템 추천을 항상 표시'를 켜면 증강을 고르기 전에도 살 아이템 카드가 뜸"
 }
