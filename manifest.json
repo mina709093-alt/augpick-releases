@@ -1,11 +1,11 @@
 {
- "version": "0.4.32",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.32.zip",
- "sha256": "7ad53b33f6bf14a2a059037a10c645b3caf62538267d1f4b2ccf69fd274e214c",
- "size": 1599423,
+ "version": "0.4.33",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.33.zip",
+ "sha256": "895668d923411ad2b6b34942187cafad4b0471db22c57027e31b109638d0009e",
+ "size": 1599745,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "딜러 챔피언에게 붐 앤 베이스와 함께 장갑 충격 추천하지 않음"
+ "notes": "프리즘 모루: 이동 속도·체력 회복 및 보호막 파편도 비교"
 }
