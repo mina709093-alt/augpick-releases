@@ -1,11 +1,11 @@
 {
- "version": "0.4.19",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.19.zip",
- "sha256": "cfc04172e8c152a6a6a4f98ab9b45311a6553d79d95f4de67e5d6db3faaae0c9",
- "size": 1592120,
+ "version": "0.4.20",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.20.zip",
+ "sha256": "77888ab93df2ca498c3cc1ea5938aa3d2544957fc381076635883425722b854f",
+ "size": 1594508,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "치유 감소 판단을 챔피언별 실제 회복 기록으로, 회복 많은 상대면 치유 감소를 먼저. 같은 방 친구 표시"
+ "notes": "증강 치명타 반영(치명적인 공격 등), 평타 케일 피해 유형, 모루가 나를 잡는 상대 반영, 탱커 세트 판금 장화, Preview CC 칭찬"
 }
