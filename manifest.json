@@ -1,11 +1,11 @@
 {
- "version": "0.4.29",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.29.zip",
- "sha256": "e6ba239f67537096fee98c15a3df874b564edd5e5e309a97f95980d337169001",
- "size": 1598525,
+ "version": "0.4.30",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.30.zip",
+ "sha256": "668e3e89d2482175d60e136c25673fa52e189ddbf095815255ee63bbe6c5d41b",
+ "size": 1599021,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "트레이 메뉴에 '화면 인식 진단'·'기록 폴더 열기' 추가, 진단 단축키가 겹치면 Ctrl+Alt+D로 대체"
+ "notes": "메이지·원딜에게 장갑 충격 같은 탱커 능력치 증강 추천 안 함, 모루 잘못 읽은 큰 수치 무시"
 }
