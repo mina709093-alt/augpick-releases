@@ -1,11 +1,11 @@
 {
- "version": "0.4.25",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.25.zip",
- "sha256": "2d4b3e273cd692d8505bfb842c9be533267c4c90c1c8cfcd696496a2c23a0923",
- "size": 1596209,
+ "version": "0.4.26",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.26.zip",
+ "sha256": "0af06988926b64629f96eea66b4ec5ee5733ee52acf659bf24387bad971949c6",
+ "size": 1597462,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "판 시작 직후 정보가 비어도 판 기록, 밀린 기록 업로드, 체력 재생 아이템도 상대 회복으로"
+ "notes": "프리즘 모루(모든 피해 흡혈·체력 및 크기) 비교, 한 장 못 읽어도 나머지로 추천"
 }
