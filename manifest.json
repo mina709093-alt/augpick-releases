@@ -1,11 +1,11 @@
 {
- "version": "0.4.30",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.30.zip",
- "sha256": "668e3e89d2482175d60e136c25673fa52e189ddbf095815255ee63bbe6c5d41b",
- "size": 1599021,
+ "version": "0.4.31",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.31.zip",
+ "sha256": "a028a22155bb09c12d532127ee3fb2c29835fb51fadad396a4641f4a3d577048",
+ "size": 1599331,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "메이지·원딜에게 장갑 충격 같은 탱커 능력치 증강 추천 안 함, 모루 잘못 읽은 큰 수치 무시"
+ "notes": "프리즘 모루 실제 문구로 맞춤(이동 속도·모든 피해 흡혈 파편 읽기)"
 }
