@@ -1,11 +1,11 @@
 {
- "version": "0.4.21",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.21.zip",
- "sha256": "4be9d2c183898f3483a9cde71ee8a8bebfda2e8e7d0fbf53bdc594225838b8c8",
- "size": 1594691,
+ "version": "0.4.22",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.22.zip",
+ "sha256": "7db65ec2c831a7eda9f90035340824116b8aa8d9f9f54777925d3ac7e1c824b9",
+ "size": 1595581,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "증강 AP/AD 방향 판단을 증강 전수 조사 기준으로(붐 앤 베이스 뒤 묵직한 한 방 감점 버그)"
+ "notes": "증강 추천 판단 전수 점검: 효과 기준 AP/AD 방향, AP 전용 챔피언에 AD 증강 감점(반대도), 보석 건틀릿·취약·죽음의 순환 분류 수정"
 }
