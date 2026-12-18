@@ -1,11 +1,11 @@
 {
- "version": "0.4.11",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.11.zip",
- "sha256": "121455e7f32ad2d178e059780c8d5f169eb37749bed4e70456ccf3e33b701330",
- "size": 1541320,
+ "version": "0.4.12",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.12.zip",
+ "sha256": "fe5b1d8afb636627ff0b7b6cfd051c1363daa3c6f79ffece876cddffe2e47178",
+ "size": 1548802,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "카드에 '재미 조합' 표시(영상에서 크게 터진 조합), 대마법사 1레벨 유지에 애니비아 Q·릴리아 W 추가, 업데이트 확인 30분마다"
+ "notes": "통계 탭 추가: 게임 모드별 챔피언/역할 원형 그래프, 챔피언 클릭 시 전적, 기간 필터, 추천대로 vs 다르게 고른 판 비교, 나를 많이 잡은 챔피언, 평균 대비 딜 비중, 많이 고른 증강"
 }
