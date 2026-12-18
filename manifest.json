@@ -1,11 +1,11 @@
 {
- "version": "0.4.28",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.28.zip",
- "sha256": "3a248d201b8920cc1d4ea1365495727b093d1a0a2a775286a737e63ce5843036",
- "size": 1598045,
+ "version": "0.4.29",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.29.zip",
+ "sha256": "e6ba239f67537096fee98c15a3df874b564edd5e5e309a97f95980d337169001",
+ "size": 1598525,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "'아이템 추천을 항상 표시'를 켜면 증강을 고르기 전에도 살 아이템 카드가 뜸"
+ "notes": "트레이 메뉴에 '화면 인식 진단'·'기록 폴더 열기' 추가, 진단 단축키가 겹치면 Ctrl+Alt+D로 대체"
 }
