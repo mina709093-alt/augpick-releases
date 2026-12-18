@@ -1,11 +1,11 @@
 {
- "version": "0.4.13",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.13.zip",
- "sha256": "0cb6e779a224f00e19ac54b32770a799e05384f3959a9f64a2e8048e5e9197e3",
- "size": 1550493,
+ "version": "0.4.14",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.14.zip",
+ "sha256": "de07a8bc1a3e5f7af7e356f18114f3f798219b37fa7e030ba11eec12567a783a",
+ "size": 1557819,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "통계 탭 추가: 최근 흐름, 역할별 성적, 같이 고른 증강 조합, 역할별 자주 산 아이템, 챔피언별 많이 고른 증강/가장 잘 풀린 판"
+ "notes": "Preview 문구 다양화: 문구 대폭 추가, 최근 12판에 나온 문장 피하기, 마무리 한마디, 조사 자연스럽게"
 }
