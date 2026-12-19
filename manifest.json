@@ -1,11 +1,11 @@
 {
- "version": "0.4.36",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.36.zip",
- "sha256": "85a658d2010bd8ce3cc5004f289cfc6387fede6f56e591074b4fe77fde53263d",
- "size": 1613186,
+ "version": "0.4.37",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.37.zip",
+ "sha256": "4fb8b006e34b3fc3c12654c1abb5088406a377e5f383a15a54510eed19851f92",
+ "size": 1621104,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "Preview: 오늘의 칭호, 추신, 추천 따른 판/무시한 판 한마디, 골드 부자 놀림"
+ "notes": "역할별 종합 기여도 점수(100점): 판 자세히·이전 게임 목록·챔피언 전적"
 }
