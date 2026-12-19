@@ -1,11 +1,11 @@
 {
- "version": "0.4.35",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.35.zip",
- "sha256": "18a87a75fddacae88ff9be66356acf32af4353b2ba35da385c0edaed826bab01",
- "size": 1605090,
+ "version": "0.4.36",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.36.zip",
+ "sha256": "85a658d2010bd8ce3cc5004f289cfc6387fede6f56e591074b4fe77fde53263d",
+ "size": 1613186,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "Preview 문구 더 다양하고 장난스럽게(새 상황 9종, 파티원 비교)"
+ "notes": "Preview: 오늘의 칭호, 추신, 추천 따른 판/무시한 판 한마디, 골드 부자 놀림"
 }
