@@ -1,11 +1,11 @@
 {
- "version": "0.4.37",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.37.zip",
- "sha256": "4fb8b006e34b3fc3c12654c1abb5088406a377e5f383a15a54510eed19851f92",
- "size": 1621104,
+ "version": "0.4.38",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.38.zip",
+ "sha256": "f3cdd2a192f46a384fffd0ee17641c299e18c0e1420a29e4bbdef5a3af28bd0e",
+ "size": 1621379,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "역할별 종합 기여도 점수(100점): 판 자세히·이전 게임 목록·챔피언 전적"
+ "notes": "치유 감소 중복 판단 수정(아군 완성 아이템 기준)"
 }
