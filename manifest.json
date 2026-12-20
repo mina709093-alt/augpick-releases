@@ -1,11 +1,11 @@
 {
- "version": "0.4.38",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.38.zip",
- "sha256": "f3cdd2a192f46a384fffd0ee17641c299e18c0e1420a29e4bbdef5a3af28bd0e",
- "size": 1621379,
+ "version": "0.4.39",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.39.zip",
+ "sha256": "854af60cf5b65436996988654f59310078643fe2460e2afe127092732c2004db",
+ "size": 1623841,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "치유 감소 중복 판단 수정(아군 완성 아이템 기준)"
+ "notes": "운명의 무기 첫 아이템 추천, 상대 피해 한쪽 90% 이상이면 딜러도 방어템 1개, 탱커 빌드에 순수 AP템 제외, Preview 치유 감소 문구"
 }
