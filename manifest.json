@@ -1,11 +1,11 @@
 {
- "version": "0.4.39",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.39.zip",
- "sha256": "854af60cf5b65436996988654f59310078643fe2460e2afe127092732c2004db",
- "size": 1623841,
+ "version": "0.4.40",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.40.zip",
+ "sha256": "e0801beaae04f3cec1f6c6db4101438d92334d6a31170d6e8fa87de36807ece7",
+ "size": 1624235,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "운명의 무기 첫 아이템 추천, 상대 피해 한쪽 90% 이상이면 딜러도 방어템 1개, 탱커 빌드에 순수 AP템 제외, Preview 치유 감소 문구"
+ "notes": "프리즘 모루 마법 관통력 % 읽기·점수, 벌이다!!! AD 위주로 판단"
 }
