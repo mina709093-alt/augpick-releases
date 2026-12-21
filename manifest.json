@@ -1,11 +1,11 @@
 {
- "version": "0.4.41",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.41.zip",
- "sha256": "8fead192d98a0fcf6fba4285280daf09b20af246785dd7affa3312fa5c6b2c83",
- "size": 1624473,
+ "version": "0.4.42",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.42.zip",
+ "sha256": "b2d79b2cb6126c4d38df1a43710be1389048e2fdd8ef40d544a25cf80fa0218e",
+ "size": 1655873,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "증강 15개의 AD/AP 방향을 설명 계수에 맞춤(붐 앤 베이스, 광대 대학, 전부 다 무너뜨려 등)"
+ "notes": "능력치 변환 증강(간지럼 괴물·순수주의자-마법사·가라앉은 자의 축복 등)에 맞춰 아이템 추천 조정, 치명타 100% 초과 방지"
 }
