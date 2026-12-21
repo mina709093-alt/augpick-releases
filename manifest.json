@@ -1,11 +1,11 @@
 {
- "version": "0.4.44",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.44.zip",
- "sha256": "5c4d6860e7d4afc608a1690b2ac5bd9db947b78b9f27be4483962a99525470ba",
- "size": 1666379,
+ "version": "0.4.45",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.45.zip",
+ "sha256": "a16dc0485b9a34c8f08c122eea1634992a34aa728d3b2e08c076fd07fafa0557",
+ "size": 1671870,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "TAB 점수판 상대 증강 읽기(확실한 것만), 반복 킬러 방어 안내 AD 챔피언에도, 치명타 100% 초과 교체 오류 수정, 모루 글자 오독 보정"
+ "notes": "모든 화면 기능이 게임 창 크기·위치·해상도에 맞춰 동작(2560x1440·창 모드·보조 모니터), TAB 상대 증강 원본 해상도로 읽기·바뀐 증강 재확인, 두 글자 증강(검무) 읽기"
 }
