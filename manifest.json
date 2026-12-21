@@ -1,11 +1,11 @@
 {
- "version": "0.4.46",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.46.zip",
- "sha256": "469496280fb85b75154e7c86b3b7f827a15eb880c8f0b0cb50a37177e52c4c70",
- "size": 1672223,
+ "version": "0.4.47",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.47.zip",
+ "sha256": "a44693c044407d8e562b70ced6700ef41370e7099e4e3172b625d0a3b99bf090",
+ "size": 1672842,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "서폿이 가속·이속 증강으로 탱커 빌드로 바뀌던 문제, 증강 아이템이 핵심 아이템을 밀어내 엉뚱한 아이템(강철심장)이 뜨던 문제 수정"
+ "notes": "내 기록이 적을 때 증강 순위를 뒤집지 않게, 커뮤니티 함정 증강을 '꿀 증강'으로 표시하던 문제, 카드가 모두 별로일 때 '셋 다 별로' 표시"
 }
