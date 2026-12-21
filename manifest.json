@@ -1,11 +1,11 @@
 {
- "version": "0.4.42",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.42.zip",
- "sha256": "b2d79b2cb6126c4d38df1a43710be1389048e2fdd8ef40d544a25cf80fa0218e",
- "size": 1655873,
+ "version": "0.4.43",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.43.zip",
+ "sha256": "89fddc22e48cdaafb61792e05770d5f9d1ca3bc872e6d73652617221030a4e83",
+ "size": 1656294,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "능력치 변환 증강(간지럼 괴물·순수주의자-마법사·가라앉은 자의 축복 등)에 맞춰 아이템 추천 조정, 치명타 100% 초과 방지"
+ "notes": "변환 증강 교체가 실제 가치도 비교(케일 순수주의자 오추천 수정), 아이템으로 보완 안 되는 증강 안내"
 }
