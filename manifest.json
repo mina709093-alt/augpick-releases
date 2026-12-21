@@ -1,11 +1,11 @@
 {
- "version": "0.4.47",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.47.zip",
- "sha256": "a44693c044407d8e562b70ced6700ef41370e7099e4e3172b625d0a3b99bf090",
- "size": 1672842,
+ "version": "0.4.48",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.48.zip",
+ "sha256": "045f8ad4327263982389dd262a52dc92d38c382b90b3f30034e1f7d7baf2153c",
+ "size": 1687596,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "내 기록이 적을 때 증강 순위를 뒤집지 않게, 커뮤니티 함정 증강을 '꿀 증강'으로 표시하던 문제, 카드가 모두 별로일 때 '셋 다 별로' 표시"
+ "notes": "증강 카드에 스킬 궁합 이유 표시, 산 완성 아이템 유지·섞인 피해 상대 방어 안내·치명타 없는 빌드 보호·치유 감소 중복 제거"
 }
