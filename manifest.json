@@ -1,11 +1,11 @@
 {
- "version": "0.4.43",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.43.zip",
- "sha256": "89fddc22e48cdaafb61792e05770d5f9d1ca3bc872e6d73652617221030a4e83",
- "size": 1656294,
+ "version": "0.4.44",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.44.zip",
+ "sha256": "5c4d6860e7d4afc608a1690b2ac5bd9db947b78b9f27be4483962a99525470ba",
+ "size": 1666379,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "변환 증강 교체가 실제 가치도 비교(케일 순수주의자 오추천 수정), 아이템으로 보완 안 되는 증강 안내"
+ "notes": "TAB 점수판 상대 증강 읽기(확실한 것만), 반복 킬러 방어 안내 AD 챔피언에도, 치명타 100% 초과 교체 오류 수정, 모루 글자 오독 보정"
 }
