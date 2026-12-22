@@ -1,11 +1,11 @@
 {
- "version": "0.4.48",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.48.zip",
- "sha256": "045f8ad4327263982389dd262a52dc92d38c382b90b3f30034e1f7d7baf2153c",
- "size": 1687596,
+ "version": "0.4.49",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.49.zip",
+ "sha256": "3010e88e226aec3e52ff8bbc55341552cf6d0eace27aa98c4e21b641bbd4fc39",
+ "size": 1688495,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "증강 카드에 스킬 궁합 이유 표시, 산 완성 아이템 유지·섞인 피해 상대 방어 안내·치명타 없는 빌드 보호·치유 감소 중복 제거"
+ "notes": "상대 증강 TAB 읽기: 두 번 열어 확인된 아이콘만 확정"
 }
