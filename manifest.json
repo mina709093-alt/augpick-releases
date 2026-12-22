@@ -1,11 +1,11 @@
 {
- "version": "0.4.49",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.49.zip",
- "sha256": "3010e88e226aec3e52ff8bbc55341552cf6d0eace27aa98c4e21b641bbd4fc39",
- "size": 1688495,
+ "version": "0.4.50",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.50.zip",
+ "sha256": "006d070406470bf31eda43aaa35a94ad27300e7b2963238dd490a559be6f757c",
+ "size": 1688635,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "상대 증강 TAB 읽기: 두 번 열어 확인된 아이콘만 확정"
+ "notes": "변신 아이템(대천사의 포옹 등) 중복 추천 수정, 15분 넘는 판 승패 채우기"
 }
