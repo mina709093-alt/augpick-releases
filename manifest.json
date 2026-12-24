@@ -1,11 +1,11 @@
 {
- "version": "0.4.52",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.52.zip",
- "sha256": "6709382dcfe1a04593a8c02020c27176a8250d8cc4adb38a6ff31379fbfb6ce1",
- "size": 1692480,
+ "version": "0.4.53",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.53.zip",
+ "sha256": "d314271df4a6de05d3e4e59c24de4bb5275d67980e16078ef4b449c96ebc5f31",
+ "size": 1692602,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "첫 아이템 추천에 빌드 갈래 최대 3개 + 이번 판 추천 표시, 눌러서 고르기"
+ "notes": "퀘스트로 합쳐진 아이템(이케시아의 몰락 → 공허의 불길) 재료를 다시 추천하던 문제 수정"
 }
