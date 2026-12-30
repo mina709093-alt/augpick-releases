@@ -1,11 +1,11 @@
 {
- "version": "0.4.55",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.55.zip",
- "sha256": "9182d8536d7afda1b6776b44ac3275d22fa528d462d0b0409491c88aeee0519a",
- "size": 1693873,
+ "version": "0.4.56",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.56.zip",
+ "sha256": "acc0c9a086f467e87864753ae1a534e1b63bc7301d0c7f59d8c9a14b74703e7b",
+ "size": 2414147,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "증강 추천: 챔피언 전용 성능 우선(전체 평균 승률 비중 축소, 시뮬·스킬 궁합 강화)"
+ "notes": "친구 화면 v5 증강 + 역할별 신발"
 }
