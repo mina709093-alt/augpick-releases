@@ -1,11 +1,11 @@
 {
- "version": "0.4.56",
- "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.56.zip",
- "sha256": "acc0c9a086f467e87864753ae1a534e1b63bc7301d0c7f59d8c9a14b74703e7b",
- "size": 2414147,
+ "version": "0.4.57",
+ "url": "https://raw.githubusercontent.com/mina709093-alt/augpick-releases/main/releases/augpick-0.4.57.zip",
+ "sha256": "68e2baecca51a47b88e329430b67fe79cd62a71e72bbfbd5ba92f15955d2e36b",
+ "size": 2416849,
  "runtime": {
   "python": "3.13",
   "qt": "6.12.1"
  },
- "notes": "친구 화면 v5 증강 + 역할별 신발"
+ "notes": "영상 근거 반영"
 }
